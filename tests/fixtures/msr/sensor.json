@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "Temperature",
+    "description": "Indoor temperature",
+    "value": 22.50,
+    "error": 0,
+    "digitalToText": "0::",
+    "connection": {"port": "1", "multiplexer": "0"},
+    "info": {
+      "type": "1",
+      "unit": "°C",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": "DS18B20_1"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Motion",
+    "description": "Motion detector",
+    "value": 0.00,
+    "error": 0,
+    "digitalToText": "1:Erkannt:Keine Bewegung",
+    "connection": {"port": "2", "multiplexer": "0"},
+    "info": {
+      "type": "1",
+      "unit": "",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": ""
+    }
+  },
+  {
+    "id": "3",
+    "name": "Contact",
+    "description": "Door contact",
+    "value": 0.00,
+    "error": 0,
+    "digitalToText": "1:EIN:AUS",
+    "connection": {"port": "3", "multiplexer": "0"},
+    "info": {
+      "type": "1",
+      "unit": "",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": ""
+    }
+  },
+  {
+    "id": "4",
+    "name": "CO2",
+    "description": "CO2 level",
+    "value": "error",
+    "error": 777002,
+    "digitalToText": "0::",
+    "connection": {"port": "4", "multiplexer": "0"},
+    "info": {
+      "type": "1",
+      "unit": "ppm",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": "CO2_1"
+    }
+  }
+]

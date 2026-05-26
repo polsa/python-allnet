@@ -1,0 +1,50 @@
+[
+  {
+    "id": "6",
+    "name": "Relay 1",
+    "description": "Main relay",
+    "value": 0,
+    "error": 0,
+    "digitalToText": "0::",
+    "connection": {"port": "0", "multiplexer": "0"},
+    "info": {
+      "type": "2",
+      "unit": "",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": ""
+    }
+  },
+  {
+    "id": "7",
+    "name": "Relay 2",
+    "description": "Secondary relay",
+    "value": 0,
+    "error": 0,
+    "digitalToText": "0::",
+    "connection": {"port": "0", "multiplexer": "0"},
+    "info": {
+      "type": "2",
+      "unit": "",
+      "enabled": "1",
+      "activ": "1",
+      "chipid": ""
+    }
+  },
+  {
+    "id": "8",
+    "name": "Relay 3 (disabled)",
+    "description": "Disabled relay",
+    "value": 0,
+    "error": 0,
+    "digitalToText": "0::",
+    "connection": {"port": "0", "multiplexer": "0"},
+    "info": {
+      "type": "2",
+      "unit": "",
+      "enabled": "0",
+      "activ": "1",
+      "chipid": ""
+    }
+  }
+]

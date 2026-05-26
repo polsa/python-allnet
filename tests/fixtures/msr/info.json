@@ -1,0 +1,1 @@
+{"devicetype":"ALL3500","devicename":"ALL3500","network":{"mode":"dhcp"},"mac":{"eth2":"00:0F:C9:AA:BB:CC","ra0":"00:0F:C9:AA:BB:CD"},"uptime":"0:01:00 up 1 min","system_rfc":"Tue, 26 May 2026 10:00:00 +0200","softversion":"335.1111","revision":"0.02","memory":{"total":"60804 kB","free":"18396 kB","used":"42408 kB","system":"13.45 MB"}}
